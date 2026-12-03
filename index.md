@@ -2,13 +2,13 @@ B. Tech in Cyber Security: Build a Secure Digital Future with DBUU
 
 The digital world is growing rapidly, and technology has become an essential part of our everyday lives. From online banking and digital payments to cloud computing and social media, almost everything depends on the internet. However, the increasing use of digital platforms has also created challenges such as cybercrime, data theft, online fraud, and security breaches. This has increased the demand for skilled professionals who can protect digital information and computer networks.
 
-Choosing a B. Tech in Cyber Security can be an excellent career decision for students interested in technology, computer systems, and digital safety. This undergraduate engineering programme helps students understand how cyber threats work and how to develop effective solutions to prevent them.
+Choosing a <a href="https://apply.dbuu.ac.in//" target="_blank">B.Tech in Cyber Security</a>can be an excellent career decision for students interested in technology, computer systems, and digital safety. This undergraduate engineering programme helps students understand how cyber threats work and how to develop effective solutions to prevent them.
 
 At Dev Bhoomi Uttarakhand University (DBUU), Dehradun, students can explore the specialised B.Tech in Cyber Security & Forensics programme offered under the School of Engineering & Computing. The programme focuses on developing technical knowledge, practical skills, and problem-solving abilities required to work in the growing field of cybersecurity.
 
 What Is B. Tech in Cyber Security?
 
-A B. Tech in Cyber Security is an undergraduate engineering programme that focuses on protecting computers, networks, applications, and digital information from cyber threats. It introduces students to the technologies and methods used to identify security risks, prevent unauthorised access, and investigate digital crimes.
+A<a href="https://apply.dbuu.ac.in//" target="_blank">B.Tech in Cyber Security</a>is an undergraduate engineering programme that focuses on protecting computers, networks, applications, and digital information from cyber threats. It introduces students to the technologies and methods used to identify security risks, prevent unauthorised access, and investigate digital crimes.
 
 The programme combines computer science fundamentals with specialised subjects such as network security, information security, software security, penetration testing, and digital forensics.
 
